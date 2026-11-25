@@ -7,8 +7,8 @@
 class Portage < Formula
   desc "One CLI command to buy from any store, native UCP or not"
   homepage "https://github.com/tomtom87/Portage"
-  url "https://rubygems.org/gems/portage-cli-0.16.0.gem"
-  sha256 "19e663f3d0daddfd150015b94486171c92685eeeb166bb785b2c11a4d0d19d39"
+  url "https://rubygems.org/gems/portage-cli-0.16.1.gem"
+  sha256 "d2da7572bfc87328e78211a9e22e44b3ae349318e31c2ee36c433c47a5eb2967"
   license "MIT"
 
   depends_on "ruby"
@@ -59,8 +59,8 @@ class Portage < Formula
   end
 
   resource "json" do
-    url "https://rubygems.org/gems/json-3.1.0.gem"
-    sha256 "3ce7ccf8fde58960177a3a756c31f292a4c1e1dedee884547096a5b0604e3bd8"
+    url "https://rubygems.org/gems/json-3.2.0.gem"
+    sha256 "4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87"
   end
 
   resource "json_schemer" do
@@ -74,8 +74,8 @@ class Portage < Formula
   end
 
   resource "mcp" do
-    url "https://rubygems.org/gems/mcp-1.10.0.gem"
-    sha256 "0ced6143750f865330fdf3e37fc82309a9bcb175d8e9ed435c89599967d35e60"
+    url "https://rubygems.org/gems/mcp-1.11.0.gem"
+    sha256 "7384992da3f4d434a648e0524c75bbe4475aff00da5febd1ce5448cae7b66503"
   end
 
   resource "mini_portile2" do
@@ -169,8 +169,8 @@ class Portage < Formula
   end
 
   resource "rack" do
-    url "https://rubygems.org/gems/rack-3.2.8.gem"
-    sha256 "1fecc85e463ebc7a2a945fff829ffcd549babeb1556384796fad946c28dc4ec7"
+    url "https://rubygems.org/gems/rack-3.2.9.gem"
+    sha256 "8235c1d08f0c461bedcff4413bbeba888173e5b09e1332ae951c98f0ee460dcc"
   end
 
   resource "rbs" do
