@@ -7,8 +7,8 @@
 class Portage < Formula
   desc "One CLI command to buy from any store, native UCP or not"
   homepage "https://github.com/tomtom87/Portage"
-  url "https://rubygems.org/gems/portage-cli-0.16.1.gem"
-  sha256 "d2da7572bfc87328e78211a9e22e44b3ae349318e31c2ee36c433c47a5eb2967"
+  url "https://rubygems.org/gems/portage-cli-0.17.0.gem"
+  sha256 "afee7d85f13b58f89c1c2fceb9d9d13d554f5cdf012296ed7c0a17897b2397ee"
   license "MIT"
 
   depends_on "ruby"
@@ -104,8 +104,8 @@ class Portage < Formula
   end
 
   resource "portage-ucp-client" do
-    url "https://rubygems.org/gems/portage-ucp-client-0.8.0.gem"
-    sha256 "80c7cc382e3add4c94bd7ec98fe432a05724d1a2f3f1ea6cefa15ceec222c6c4"
+    url "https://rubygems.org/gems/portage-ucp-client-0.9.0.gem"
+    sha256 "cffc3b956e246ca009d89ec6022c56e3bc15e826df849129717ebe18012a3221"
   end
 
   resource "portage-ucp-decision" do
