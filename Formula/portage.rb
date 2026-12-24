@@ -7,8 +7,8 @@
 class Portage < Formula
   desc "One CLI command to buy from any store, native UCP or not"
   homepage "https://github.com/tomtom87/Portage"
-  url "https://rubygems.org/gems/portage-cli-0.17.0.gem"
-  sha256 "afee7d85f13b58f89c1c2fceb9d9d13d554f5cdf012296ed7c0a17897b2397ee"
+  url "https://rubygems.org/gems/portage-cli-0.18.0.gem"
+  sha256 "bd6999577b788f076651208cab85aa2c863eee10ab8d8a9976286191e1a1eb09"
   license "MIT"
 
   depends_on "ruby"
@@ -19,18 +19,18 @@ class Portage < Formula
   end
 
   resource "bigdecimal" do
-    url "https://rubygems.org/gems/bigdecimal-4.1.3.gem"
-    sha256 "61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66"
+    url "https://rubygems.org/gems/bigdecimal-4.1.4.gem"
+    sha256 "786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593"
   end
 
   resource "erb" do
-    url "https://rubygems.org/gems/erb-6.0.7.gem"
-    sha256 "c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92"
+    url "https://rubygems.org/gems/erb-6.1.0.gem"
+    sha256 "23b3069b7da84f36519eb4a18f40bb8e79b98efa9afacdaaf19e39eff350037b"
   end
 
   resource "faraday" do
-    url "https://rubygems.org/gems/faraday-2.15.1.gem"
-    sha256 "8708154deda739c5e86cc42b74960e23e8491fce0eba9e11639a6a34b1ac288f"
+    url "https://rubygems.org/gems/faraday-2.17.0.gem"
+    sha256 "03133b59bf91442cc161eca7300b5c923024d2f67100b651baf584ce3d6c081d"
   end
 
   resource "faraday-net_http" do
@@ -44,8 +44,8 @@ class Portage < Formula
   end
 
   resource "io-console" do
-    url "https://rubygems.org/gems/io-console-0.9.5.gem"
-    sha256 "83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5"
+    url "https://rubygems.org/gems/io-console-0.9.6.gem"
+    sha256 "1df4aee1622ab6666cd0a5ae5ad9ccc77bddd32d6c3a325fa452011ef1e4b9c1"
   end
 
   resource "irb" do
@@ -59,8 +59,8 @@ class Portage < Formula
   end
 
   resource "json" do
-    url "https://rubygems.org/gems/json-3.2.0.gem"
-    sha256 "4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87"
+    url "https://rubygems.org/gems/json-3.3.2.gem"
+    sha256 "c0bb984ea82012f44b89384d10769b0898030c1068acc5f1cd1b4f2d7ff17759"
   end
 
   resource "json_schemer" do
@@ -74,8 +74,8 @@ class Portage < Formula
   end
 
   resource "mcp" do
-    url "https://rubygems.org/gems/mcp-1.11.0.gem"
-    sha256 "7384992da3f4d434a648e0524c75bbe4475aff00da5febd1ce5448cae7b66503"
+    url "https://rubygems.org/gems/mcp-1.14.0.gem"
+    sha256 "957baa22ead8a9cfd05bb9e27d1be2f1208804f24ee876ed96bad7884c4a3674"
   end
 
   resource "mini_portile2" do
@@ -84,8 +84,8 @@ class Portage < Formula
   end
 
   resource "net-http" do
-    url "https://rubygems.org/gems/net-http-0.10.0.gem"
-    sha256 "1a2ff6e37a05724973c43f2bf7bf105f59c36a4cd0a7e9b1c021a0a566987c27"
+    url "https://rubygems.org/gems/net-http-0.11.1.gem"
+    sha256 "2d9b4c8547220c22943efa35447b324a8f84151a98a15159ff62f608981aac48"
   end
 
   resource "net-protocol" do
@@ -164,8 +164,8 @@ class Portage < Formula
   end
 
   resource "prism" do
-    url "https://rubygems.org/gems/prism-2.1.0.gem"
-    sha256 "1c0a7c6dea0e93183390fb123f007564dbe663198e2f86ad87204151147601f3"
+    url "https://rubygems.org/gems/prism-2.3.0.gem"
+    sha256 "1a12f07cfc8627ae13036759d3b02347752badaadd596a2e98b88d12f38d3ad3"
   end
 
   resource "rack" do
@@ -174,13 +174,13 @@ class Portage < Formula
   end
 
   resource "rbs" do
-    url "https://rubygems.org/gems/rbs-4.2.0.gem"
-    sha256 "51f7b886dcc05bc09e10b901daa6a81829f6adc03101d6ca9ea4aac6103e0674"
+    url "https://rubygems.org/gems/rbs-4.4.0.gem"
+    sha256 "4e33e5fb6735a0a0bae8acc726c34f0cc404c47dd0895ec27c0b317f59b5463a"
   end
 
   resource "rdoc" do
-    url "https://rubygems.org/gems/rdoc-8.1.0.gem"
-    sha256 "befc37880a5cfd36dcb176c748b5fd5ee39dd3536a75e81824e4972ce230f60a"
+    url "https://rubygems.org/gems/rdoc-8.2.0.gem"
+    sha256 "c5dd59a5bec8d5eb2fda9e1de9fa9613576039ee42eaf73d209e2fb6cc67d70c"
   end
 
   resource "regexp_parser" do
@@ -189,8 +189,8 @@ class Portage < Formula
   end
 
   resource "reline" do
-    url "https://rubygems.org/gems/reline-0.7.0.gem"
-    sha256 "5b012d8e55dbf9d450f12bde2cf7d15ff546ae80b3f8f3b30e570d431815583d"
+    url "https://rubygems.org/gems/reline-0.8.0.gem"
+    sha256 "20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837"
   end
 
   resource "simpleidn" do
@@ -199,8 +199,8 @@ class Portage < Formula
   end
 
   resource "sqlite3" do
-    url "https://rubygems.org/gems/sqlite3-2.10.2.gem"
-    sha256 "f1ea68cd3287f8a49f39a088ac9e4bd0ef4e7f394c3d4a60dd4c7e44b0566964"
+    url "https://rubygems.org/gems/sqlite3-2.11.0.gem"
+    sha256 "2f573986b198efd55373261934ca2e0c13e2eae8703d6e751bd13b3f531f6047"
   end
 
   resource "timeout" do
@@ -214,8 +214,8 @@ class Portage < Formula
   end
 
   resource "uri" do
-    url "https://rubygems.org/gems/uri-1.1.2.gem"
-    sha256 "89292e98eabbef6248b0a0ed5e7e398e152f83f17560023a6d94a7f492b169fb"
+    url "https://rubygems.org/gems/uri-1.1.4.gem"
+    sha256 "06e7fcaad4d0798128e6e083cd41f73fcfcc2e287b69bbcdabd8a61b01dc5099"
   end
 
   def install
