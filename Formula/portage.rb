@@ -7,8 +7,8 @@
 class Portage < Formula
   desc "One CLI command to buy from any store, native UCP or not"
   homepage "https://github.com/tomtom87/Portage"
-  url "https://rubygems.org/gems/portage-cli-0.20.0.gem"
-  sha256 "6ce0a4928c9d2cc7bf662a684c2269c107ca9e669ddcbec9eea8b30dfa2e7472"
+  url "https://rubygems.org/gems/portage-cli-0.22.0.gem"
+  sha256 "7bab77601605bfcc56be5732c5f51907a88dc74a8427f1cdd98de993724ab00c"
   license "MIT"
 
   depends_on "ruby"
@@ -94,13 +94,13 @@ class Portage < Formula
   end
 
   resource "portage-ucp" do
-    url "https://rubygems.org/gems/portage-ucp-0.17.0.gem"
-    sha256 "2f79399b12c8488fdbd2fe9ed38e1bd71085978cecbfd230499320b034a3c0c1"
+    url "https://rubygems.org/gems/portage-ucp-0.18.0.gem"
+    sha256 "2dba3f9927a4c5966b3ced2d710b8366b09b36195e5865f86301a11c3dd4a9ca"
   end
 
   resource "portage-ucp-bigcommerce" do
-    url "https://rubygems.org/gems/portage-ucp-bigcommerce-0.2.1.gem"
-    sha256 "0868bf0949c2ba09df0331dd22068687afdebc2fb65755fdfb9e9789158192b7"
+    url "https://rubygems.org/gems/portage-ucp-bigcommerce-0.2.2.gem"
+    sha256 "dfc33d72ebc8197f50161625dd9c82d09710aeee51ea492bd5a932be8419825f"
   end
 
   resource "portage-ucp-client" do
@@ -114,13 +114,13 @@ class Portage < Formula
   end
 
   resource "portage-ucp-etsy" do
-    url "https://rubygems.org/gems/portage-ucp-etsy-0.1.5.gem"
-    sha256 "6e733f55144c7d70218c1d23921841133e1ada235ae5ac4260f651e821ae02e7"
+    url "https://rubygems.org/gems/portage-ucp-etsy-0.1.6.gem"
+    sha256 "bad8fe9158098ecf9b3a7ec82f9721e18d3db39ed3b132d2bb5ea51f88e1d254"
   end
 
   resource "portage-ucp-instagram" do
-    url "https://rubygems.org/gems/portage-ucp-instagram-0.2.0.gem"
-    sha256 "3d5f890f4f4b216d0e21b6776ccbfe450f12c80993cf9b7951714204e6f9e41d"
+    url "https://rubygems.org/gems/portage-ucp-instagram-0.2.1.gem"
+    sha256 "2696935b64350c4db46842d7c93c18d561790f8590c68999f4ae74d6bf3e3a31"
   end
 
   resource "portage-ucp-journal" do
@@ -129,28 +129,28 @@ class Portage < Formula
   end
 
   resource "portage-ucp-magento" do
-    url "https://rubygems.org/gems/portage-ucp-magento-0.2.1.gem"
-    sha256 "c118171e6be1e344c74e85a14a9802799bdf1ad6125b15e1864a866191a9086d"
+    url "https://rubygems.org/gems/portage-ucp-magento-0.2.2.gem"
+    sha256 "52adacd555ade4750fd1bc921ba03e2c36cebd90fa936109e4df70d2d9b9d7d5"
   end
 
   resource "portage-ucp-shopify" do
-    url "https://rubygems.org/gems/portage-ucp-shopify-0.7.0.gem"
-    sha256 "e644c41044e28d7212bc7f1b09f7ffed7c52204ba97ad9c94f31cdbf02ff96fb"
+    url "https://rubygems.org/gems/portage-ucp-shopify-0.8.0.gem"
+    sha256 "c59d32420a26f3ed8443b64fd71dcf78f9b0eb1fdfd1eef16477980297b537f6"
   end
 
   resource "portage-ucp-webmcp" do
-    url "https://rubygems.org/gems/portage-ucp-webmcp-0.2.0.gem"
-    sha256 "9c86aa43ddd2bfcf9276691d2b0a85c28b58189b73bb5766bc8b13ab1aaf43b7"
+    url "https://rubygems.org/gems/portage-ucp-webmcp-0.2.1.gem"
+    sha256 "35079f0d062fc406c11314d7fcc11f51cb3e765d162974d88c58881bf48c0bd4"
   end
 
   resource "portage-ucp-wix" do
-    url "https://rubygems.org/gems/portage-ucp-wix-0.2.1.gem"
-    sha256 "c2244c632eaf2e155d1cb9a1beabf84f42b069daa64d04a50340d8e0cbc8b754"
+    url "https://rubygems.org/gems/portage-ucp-wix-0.2.2.gem"
+    sha256 "0fa1fbf60bbec9d7852f3a0ab2ae066444744ab4249d4b581a86e65437eef277"
   end
 
   resource "portage-ucp-woocommerce" do
-    url "https://rubygems.org/gems/portage-ucp-woocommerce-0.3.0.gem"
-    sha256 "895a3b24170e68f7275c4765501a0530caac78910bd75f5611361f393c927955"
+    url "https://rubygems.org/gems/portage-ucp-woocommerce-0.3.1.gem"
+    sha256 "a7cc1a06be56d3a3b7d9436b9ff79f0dae4590190f2d3b845bcd9e9a55544428"
   end
 
   resource "pp" do
