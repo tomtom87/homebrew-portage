@@ -7,8 +7,8 @@
 class Portage < Formula
   desc "One CLI command to buy from any store, native UCP or not"
   homepage "https://github.com/tomtom87/Portage"
-  url "https://rubygems.org/gems/portage-cli-0.19.0.gem"
-  sha256 "d572d14d0eb6f606045e8ccd35ac1ddff035158f38ec192ff991b9a2f3ab2762"
+  url "https://rubygems.org/gems/portage-cli-0.20.0.gem"
+  sha256 "6ce0a4928c9d2cc7bf662a684c2269c107ca9e669ddcbec9eea8b30dfa2e7472"
   license "MIT"
 
   depends_on "ruby"
@@ -74,8 +74,8 @@ class Portage < Formula
   end
 
   resource "mcp" do
-    url "https://rubygems.org/gems/mcp-1.14.0.gem"
-    sha256 "957baa22ead8a9cfd05bb9e27d1be2f1208804f24ee876ed96bad7884c4a3674"
+    url "https://rubygems.org/gems/mcp-1.15.0.gem"
+    sha256 "167896434b0ef508caaad24002661bf48ad7196f84695c8f8fb9b65ef58c3f42"
   end
 
   resource "mini_portile2" do
@@ -104,8 +104,8 @@ class Portage < Formula
   end
 
   resource "portage-ucp-client" do
-    url "https://rubygems.org/gems/portage-ucp-client-0.9.0.gem"
-    sha256 "cffc3b956e246ca009d89ec6022c56e3bc15e826df849129717ebe18012a3221"
+    url "https://rubygems.org/gems/portage-ucp-client-0.10.0.gem"
+    sha256 "9960541b297082eec7b3bb6da64766d7aa3a48cbd80f11c5d4b76a6d78bb4bfa"
   end
 
   resource "portage-ucp-decision" do
@@ -184,8 +184,8 @@ class Portage < Formula
   end
 
   resource "regexp_parser" do
-    url "https://rubygems.org/gems/regexp_parser-2.13.4.gem"
-    sha256 "1d0547814f57e6f00946957bd0ca201bc42f42cfb08eee89df60998aedcd8a3b"
+    url "https://rubygems.org/gems/regexp_parser-2.14.0.gem"
+    sha256 "60e5a6d8b164c8d679f4526682ebcba51d6c8e2cd0f372d2999885d46704c476"
   end
 
   resource "reline" do
@@ -199,8 +199,8 @@ class Portage < Formula
   end
 
   resource "sqlite3" do
-    url "https://rubygems.org/gems/sqlite3-2.11.0.gem"
-    sha256 "2f573986b198efd55373261934ca2e0c13e2eae8703d6e751bd13b3f531f6047"
+    url "https://rubygems.org/gems/sqlite3-2.12.0.gem"
+    sha256 "7ab9cba9abd35ad1348d0c7f873041f2a7867c1f46dda295218556e75063207c"
   end
 
   resource "timeout" do
